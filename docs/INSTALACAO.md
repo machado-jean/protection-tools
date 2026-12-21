@@ -3,6 +3,11 @@
 Este guia prepara um computador Windows para desenvolver, testar e compilar o
 Protection Tools para Windows e Android.
 
+Seções: 1 O que será instalado · 2 Git · 3 Flutter SDK · 4 Windows ·
+5 Android · 6 Testar no Android · 7 Preparar este projeto · 8 Validar o
+código · 9 e 10 Executar · 11 e 12 Gerar pacotes · 13 Diagnóstico ·
+14 Checklist final. Leia só a seção necessária.
+
 As páginas oficiais devem prevalecer caso algum nome de componente ou versão
 mude:
 
@@ -191,13 +196,14 @@ Um aparelho físico costuma consumir menos recursos do computador que o emulador
 Abra um PowerShell na raiz do repositório:
 
 ```powershell
-cd C:\caminho\para\protection-tools
-flutter create --platforms=windows,android .
+Set-Location -LiteralPath C:\caminho\para\protection-tools
 flutter pub get
 ```
 
-O primeiro comando gera os diretórios nativos `windows` e `android` que ainda não
-fazem parte do protótipo inicial.
+Os diretórios nativos `windows` e `android` já fazem parte do repositório
+desde a v0.1.0. Só se algum deles faltar, gere-o com
+`flutter create --platforms=windows,android .` e confira o diff antes de
+versionar.
 
 ## 8. Validar o código
 
