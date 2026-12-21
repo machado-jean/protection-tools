@@ -47,6 +47,12 @@ app.*.map.json
 # Widget Preview related
 .widget_preview/
 
+# Claude Code: configuração pessoal, worktrees e registro local do ciclo PDCA
+.claude/settings.local.json
+.claude/worktrees/
+CLAUDE.local.md
+.local/
+
 # Material de terceiros e binários: ficam só na máquina local (repositório público)
 /references/
 /releases/**/*.apk

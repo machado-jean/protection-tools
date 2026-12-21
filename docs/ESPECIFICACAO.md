@@ -1,5 +1,13 @@
 # Especificação do Protection Tools
 
+Referência funcional e técnica da calculadora 50/51 (v0.1.0) e do roadmap.
+Leia só a seção necessária (`grep -n '^#' docs/ESPECIFICACAO.md`).
+
+Seções: 1 Objetivo · 2 Público · 3 Escopo · 4 Tecnologia · 5 Conceitos e
+unidades · 6 Parametrização geral · 7 Função 51 · 8 Função 50 · 9 Função
+responsável · 10 Gráfico · 11 Interface · 12 Validações · 13 Testes mínimos ·
+14 Arquitetura · 15 Roadmap · 16 Critérios de aceite do MVP.
+
 ## 1. Objetivo
 
 O Protection Tools é uma calculadora técnica para auxiliar ensaios e análises de
@@ -274,8 +282,9 @@ visível, mas não há marcador de atuação e o resultado é `Não atua`.
 - Entradas inválidas não devem fechar o aplicativo.
 - Divisões por zero, potências inválidas e resultados não finitos não devem ser
   enviados ao gráfico.
-- Uma entrada inválida deve ser sinalizada no campo; a versão atual ainda precisa
-  receber essa apresentação visual.
+- Uma entrada inválida deve ser sinalizada no campo e não pode entrar no
+  cálculo. Na v0.1.0, entradas inválidas ainda viram zero ou valor padrão em
+  silêncio; essa apresentação visual é a primeira pendência da Etapa 1.
 
 ## 13. Testes mínimos
 
@@ -308,6 +317,9 @@ test/
 - `protection_calculator.dart`: conversões, equações e decisão 50/51.
 - `selectivity_chart.dart`: desenho logarítmico e marcador.
 - `main.dart`: composição da tela e captura das entradas.
+
+O mapa atualizado, com classes e testes por área, fica em
+[`code-map.md`](code-map.md).
 
 ## 15. Roadmap
 
