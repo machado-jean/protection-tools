@@ -123,8 +123,6 @@ Builds, `flutter create`, instaladores e CI rodam em segundo plano
 CI, `gh run watch <id> --exit-status` em segundo plano. Ler só o fim da saída.
 Prompts interativos (UAC, licenças do Android) ficam com o usuário.
 
-## Documentação e registro
+## Documentação
 
-- Regras de escrita em `.claude/rules/documentacao.md`.
-- Decisões, registro e pendências ficam no vault
-  (`10-Projetos/Protection Tools/`), não no repositório.
+Regras de escrita em `.claude/rules/documentacao.md`.
