@@ -5,9 +5,6 @@ paths:
 
 # Documentação
 
-Resumo da pedra fundamental (nota `20-Areas/Desenvolvimento de software` do
-vault).
-
 - Prosa quebrada em 80 colunas, de preferência no fim de frases ou orações.
   Tabelas, URLs e código podem passar.
 - Limites: `CLAUDE.md` até 200 linhas, regras até ~60, agentes até ~80,
