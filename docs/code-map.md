@@ -57,6 +57,8 @@ Projetos nativos gerados pelo `flutter create`.
   `.claude/agents/` (`revisor-codigo`, `executor-testes`,
   `consultor-spec`), `.claude/hooks/` (`readonly-git.mjs`,
   `lint-edited.mjs`) e `.claude/settings.json`.
+- Testes: `test/claude_code_guards_test.dart` (exige Node.js; sem ele, os
+  testes do hook são ignorados).
 
 ## documentacao
 
